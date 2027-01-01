@@ -2,6 +2,8 @@
 
 A Python and OpenCV learning project that uses Haar cascades to detect faces, smiles and eyes in images and webcam frames.
 
+![Face detection illustration](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXl9EqF0Dbu9oxIz9d_Fe1EAjyo1_bePQC1A&usqp=CAU)
+
 ## Examples
 
 - [face_Detector.py](face_Detector.py): detect faces in `Data/face2.jpg`.
