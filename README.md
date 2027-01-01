@@ -1,61 +1,36 @@
-
 # Face and Smile Detector
 
-**This project contains the following:**
+A Python and OpenCV learning project that uses Haar cascades to detect faces, smiles and eyes in images and webcam frames.
 
-***Note :*** *If you are a Beginner then do the following*
+## Examples
 
-1. Go to the command prompt and run the following command
+- [face_Detector.py](face_Detector.py): detect faces in `Data/face2.jpg`.
+- [video_face_detection.py](video_face_detection.py): detect faces from a webcam.
+- [smile_detection.py](smile_detection.py): detect faces and smiles from a webcam.
+- [eyes_detection.py](eyes_detection.py): detect faces, smiles and eyes from a webcam.
 
+The [Data](Data) directory contains sample images and pretrained face, smile and eye cascade XML files. The scripts convert frames to grayscale and draw rectangles around detections.
 
+## Run locally
 
-```bash
-  pip install opencv-python
-```
-
-This allows you to run the opencv python liberary that helps us to do Computer Vision / deep Learning.
-
-
-## Run Locally
-
-Clone the project
+Requires Python and a desktop environment for OpenCV windows. The webcam examples also require a camera.
 
 ```bash
-  git clone https://github.com/BlamerX/Face-and-Smile-Detector.git
+git clone https://github.com/BlamerX/Face-and-Smile-Detection.git
+cd Face-and-Smile-Detection
+python -m pip install opencv-python scikit-learn
 ```
 
-Go to the project directory
+Run a script from the repository root so its relative `Data/` paths resolve:
 
 ```bash
-  cd my-project
+python face_Detector.py
+# Or choose a webcam example:
+python video_face_detection.py
+python smile_detection.py
+python eyes_detection.py
 ```
 
-Run the project
+The still-image example waits for a key press; the webcam face example exits with Q. Detection quality depends on the input and classifiers. These scripts are experiments, not production-grade recognition.
 
-```bash
-  python python-file.py
-```
-
-
-
-
-## How to Start
-
-To get Started run the files in order of the following as this order is from easy to difficulty
-
-1. We start with a image and we try to use our model so that it takes a image as input an using the haar cascade files at 
-https://github.com/opencv/opencv/tree/master/data/haarcascades
-
-![App Screenshot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXl9EqF0Dbu9oxIz9d_Fe1EAjyo1_bePQC1A&usqp=CAU)
-
-These are some pretrained model that helps us to get started in the early stages so that we can get a boost.
-
-**Order in which we will run the files is :**
-
- - [face_Detector.py](https://github.com/BlamerX/Face-and-Smile-Detector/blob/main/face_Detector.py)
- - [video_face_detection.py](https://github.com/BlamerX/Face-and-Smile-Detector/blob/main/face_Detector.py)
- - [smile_detection.py](https://github.com/BlamerX/Face-and-Smile-Detector/blob/main/smile_detection.py)
- - [eyes_detection.py](https://github.com/BlamerX/Face-and-Smile-Detector/blob/main/eyes_detection.py)
-
-
- 
+OpenCV's pretrained classifiers: [Haar cascades](https://github.com/opencv/opencv/tree/master/data/haarcascades).
